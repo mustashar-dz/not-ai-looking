@@ -1,0 +1,9 @@
+.eyebrow { text-transform: uppercase; letter-spacing: .2em; }
+.card { border-left: 4px solid #7c3aed; border-radius: 20px; }
+.a:hover { transform: translateY(-4px); }
+.b:hover { transform: translateY(-4px); }
+.c:hover { transform: scale(1.05); }
+.d { animation: float 3s infinite; border-radius: 32px; }
+.e { animation: spin 3s linear infinite; border-radius: 9999px; }
+.f { animation-iteration-count: infinite; }
+@keyframes float { to { transform: translateY(-9px); } }
