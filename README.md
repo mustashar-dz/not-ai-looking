@@ -4,6 +4,8 @@
 
 A Claude skill and an audit script for web pages that should not look machine-made.
 
+![A generic purple page is marked, then replaced by a calm page about bicycles](preview.webp)
+
 The skill makes Claude decide what belongs to this subject before it writes any CSS. The script then reads the page and lists the usual tells, with line numbers.
 
 ```
