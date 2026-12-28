@@ -1,0 +1,6 @@
+{
+  "name": "mustashar-design",
+  "description": "Design tools from Mustashar",
+  "owner": { "name": "Mustashar", "url": "https://mustashar.org" },
+  "plugins": [{ "name": "not-ai-looking", "source": "./", "description": "Design rules and an audit script that keep web pages from looking machine-made" }]
+}

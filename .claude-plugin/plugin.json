@@ -1,0 +1,9 @@
+{
+  "name": "not-ai-looking",
+  "version": "1.0.0",
+  "description": "Design rules and an audit script that keep web pages from looking machine-made",
+  "author": { "name": "Mustashar", "url": "https://mustashar.org" },
+  "homepage": "https://github.com/mustashar-dz/not-ai-looking",
+  "license": "MIT",
+  "keywords": ["design", "frontend", "css", "audit", "rtl"]
+}
