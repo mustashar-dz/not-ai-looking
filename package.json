@@ -1,0 +1,14 @@
+{
+  "name": "not-ai-looking",
+  "version": "1.0.0",
+  "description": "Design rules and an audit script that keep web pages from looking machine-made",
+  "type": "module",
+  "bin": { "not-ai-looking": "skills/not-ai-looking/scripts/audit.mjs" },
+  "files": ["skills"],
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "engines": { "node": ">=18" },
+  "keywords": ["design", "audit", "css", "claude", "skill"],
+  "repository": "github:mustashar-dz/not-ai-looking",
+  "author": "Mustashar (https://mustashar.org)",
+  "license": "MIT"
+}
